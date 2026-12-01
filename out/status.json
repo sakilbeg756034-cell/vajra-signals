@@ -1,52 +1,39 @@
 {
-  "as_of_session": "2026-11-30",
-  "generated_at_utc": "2026-11-30T16:53:17+00:00",
+  "as_of_session": "2026-12-01",
+  "generated_at_utc": "2026-12-01T17:17:01+00:00",
   "built_by": "github-actions",
   "universe_rows": 746,
-  "eligible": 670,
+  "eligible": 666,
   "n_holdings": 20,
   "exit_rank": 50,
   "top_symbols": [
     "SBC",
     "SHREEJISPG",
     "SANSERA",
-    "SGMART",
     "ATHERENERG",
     "LAURUSLABS",
-    "RUBICON",
+    "SGMART",
+    "CPPLUS",
     "MBAPL",
     "GCSL",
-    "CPPLUS",
     "KRISHANA",
-    "SKYGOLD",
-    "WELCORP",
-    "SSWL",
+    "RUBICON",
     "TFCILTD",
-    "SAILIFE",
-    "PAISALO",
+    "RATNAVEER",
+    "DIACABS",
     "ANANDRATHI",
-    "ACUTAAS",
-    "WHEELS"
+    "SAILIFE",
+    "WELCORP",
+    "SHILPAMED",
+    "DIVISLAB",
+    "PAISALO"
   ],
   "sessions_added_this_run": [
-    "2026-11-30"
+    "2026-12-01"
   ],
-  "holidays_or_unpublished": [
-    "2026-11-28",
-    "2026-11-29"
-  ],
+  "holidays_or_unpublished": [],
   "corporate_action_events_known": 34026,
-  "reference_names_known": 2651,
-  "isin_lineage_added": [
-    {
-      "Symbol": "INTERARCH",
-      "OldISIN": "INE00M901018",
-      "NewISIN": "INE00M901026",
-      "OldLast": "2026-11-27",
-      "NewFirst": "2026-11-30",
-      "GapDays": 3,
-      "CanonicalISIN": "INE00M901018"
-    }
-  ],
+  "reference_names_known": 2641,
+  "isin_lineage_added": [],
   "isin_lineage_unresolved": []
 }
