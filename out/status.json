@@ -1,6 +1,6 @@
 {
-  "as_of_session": "2026-12-09",
-  "generated_at_utc": "2026-12-09T12:39:31+00:00",
+  "as_of_session": "2026-12-10",
+  "generated_at_utc": "2026-12-10T15:17:30+00:00",
   "built_by": "github-actions",
   "universe_rows": 746,
   "eligible": 670,
@@ -8,32 +8,51 @@
   "exit_rank": 50,
   "top_symbols": [
     "SBC",
-    "SHREEJISPG",
     "LAURUSLABS",
+    "SHREEJISPG",
     "SANSERA",
     "RUBICON",
     "MBAPL",
     "ATHERENERG",
     "CPPLUS",
-    "WELCORP",
     "RATNAVEER",
+    "WELCORP",
     "DIVISLAB",
     "ANANDRATHI",
-    "SHILPAMED",
     "GCSL",
+    "SHILPAMED",
+    "KRISHANA",
+    "SKYGOLD",
+    "DIACABS",
     "RAYMOND",
     "TFCILTD",
-    "SKYGOLD",
-    "KRISHANA",
-    "NEOGEN",
-    "DIACABS"
+    "SAILIFE"
   ],
   "sessions_added_this_run": [
-    "2026-12-09"
+    "2026-12-10"
   ],
   "holidays_or_unpublished": [],
-  "corporate_action_events_known": 34029,
-  "reference_names_known": 2645,
-  "isin_lineage_added": [],
+  "corporate_action_events_known": 34032,
+  "reference_names_known": 2647,
+  "isin_lineage_added": [
+    {
+      "Symbol": "KAPSTON",
+      "OldISIN": "INE542Z01028",
+      "NewISIN": "INE542Z01036",
+      "OldLast": "2026-12-09",
+      "NewFirst": "2026-12-10",
+      "GapDays": 1,
+      "CanonicalISIN": "INE542Z01010"
+    },
+    {
+      "Symbol": "SPAL",
+      "OldISIN": "INE212I01016",
+      "NewISIN": "INE212I01024",
+      "OldLast": "2026-12-09",
+      "NewFirst": "2026-12-10",
+      "GapDays": 1,
+      "CanonicalISIN": "INE212I01016"
+    }
+  ],
   "isin_lineage_unresolved": []
 }
