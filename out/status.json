@@ -1,6 +1,6 @@
 {
-  "as_of_session": "2026-12-22",
-  "generated_at_utc": "2026-12-22T11:05:57+00:00",
+  "as_of_session": "2026-12-23",
+  "generated_at_utc": "2026-12-23T11:07:53+00:00",
   "built_by": "github-actions",
   "universe_rows": 746,
   "eligible": 668,
@@ -8,32 +8,42 @@
   "exit_rank": 50,
   "top_symbols": [
     "SBC",
+    "RUBICON",
     "SANSERA",
     "LAURUSLABS",
-    "RUBICON",
-    "CPPLUS",
     "SHILPAMED",
+    "CPPLUS",
     "ATHERENERG",
-    "GCSL",
     "SHREEJISPG",
+    "GCSL",
     "DIACABS",
+    "MBAPL",
     "DIVISLAB",
     "SAILIFE",
-    "MBAPL",
     "WELCORP",
-    "ANANDRATHI",
     "KRISHANA",
-    "TFCILTD",
-    "AKUMS",
+    "ANANDRATHI",
     "ACUTAAS",
-    "SONACOMS"
+    "SKYGOLD",
+    "TFCILTD",
+    "NEOGEN"
   ],
   "sessions_added_this_run": [
-    "2026-12-22"
+    "2026-12-23"
   ],
   "holidays_or_unpublished": [],
-  "corporate_action_events_known": 34038,
-  "reference_names_known": 2658,
-  "isin_lineage_added": [],
+  "corporate_action_events_known": 34040,
+  "reference_names_known": 2660,
+  "isin_lineage_added": [
+    {
+      "Symbol": "BOSCHLTD",
+      "OldISIN": "INE323A01026",
+      "NewISIN": "INE323A01034",
+      "OldLast": "2026-12-22",
+      "NewFirst": "2026-12-23",
+      "GapDays": 1,
+      "CanonicalISIN": "INE323A01026"
+    }
+  ],
   "isin_lineage_unresolved": []
 }
