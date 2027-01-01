@@ -1,39 +1,39 @@
 {
-  "as_of_session": "2026-12-31",
-  "generated_at_utc": "2026-12-31T11:05:02+00:00",
+  "as_of_session": "2027-01-01",
+  "generated_at_utc": "2027-01-01T11:20:55+00:00",
   "built_by": "github-actions",
   "universe_rows": 746,
   "eligible": 668,
   "n_holdings": 20,
   "exit_rank": 50,
   "top_symbols": [
-    "RUBICON",
     "LAURUSLABS",
+    "RUBICON",
     "SANSERA",
-    "SBC",
     "ATHERENERG",
     "SHILPAMED",
     "CPPLUS",
-    "WELCORP",
-    "DIVISLAB",
-    "ACUTAAS",
     "SHREEJISPG",
+    "SBC",
     "SAILIFE",
-    "HONASA",
+    "DIVISLAB",
+    "WELCORP",
     "DIACABS",
-    "MBAPL",
+    "ACUTAAS",
+    "HONASA",
     "AKUMS",
+    "MBAPL",
     "ANANDRATHI",
     "SKYGOLD",
-    "SONACOMS",
-    "KRISHANA"
+    "AETHER",
+    "SONACOMS"
   ],
   "sessions_added_this_run": [
-    "2026-12-31"
+    "2027-01-01"
   ],
   "holidays_or_unpublished": [],
-  "corporate_action_events_known": 34047,
-  "reference_names_known": 2671,
+  "corporate_action_events_known": 34049,
+  "reference_names_known": 2670,
   "isin_lineage_added": [],
   "isin_lineage_unresolved": []
 }
